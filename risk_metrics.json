@@ -2,25 +2,25 @@
   "SOL": {
     "risk": 39,
     "volatility": "Low",
-    "volume": "Very High",
-    "trend": "Neutral"
+    "volume": "Medium",
+    "trend": "Bearish"
   },
   "ETH": {
-    "risk": 25,
+    "risk": 32,
     "volatility": "Low",
     "volume": "High",
-    "trend": "Neutral"
+    "trend": "Bearish"
   },
   "BNB": {
-    "risk": 51,
-    "volatility": "Low",
-    "volume": "Medium",
-    "trend": "Neutral"
-  },
-  "XRP": {
-    "risk": 38,
+    "risk": 29,
     "volatility": "Low",
     "volume": "Very High",
-    "trend": "Neutral"
+    "trend": "Bearish"
+  },
+  "XRP": {
+    "risk": 21,
+    "volatility": "Low",
+    "volume": "High",
+    "trend": "Bearish"
   }
 }
